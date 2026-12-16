@@ -97,7 +97,7 @@ export const projects = [
     description:
       'Interactive astrology application with automated transit calculations, multi-chart generation, and dynamic SVG visualizations. Originally built with Vanilla JavaScript and an MVC architecture, then rebuilt with React and Next.js using reusable components and a more maintainable state and data flow. Integrates the Gemini API for AI-generated chart interpretations.',
     tech: ['React.js', 'Next.js', 'TanStack Query', 'Tailwind CSS', 'Framer Motion', 'Gemini API'],
-    link: 'https://liascope.vercel.app/',
+    link: 'https://liascope-astrology.vercel.app/',
     github: 'https://github.com/liascope/liascope-astrology',
     images: generateImages('astroReact', 6),
   },
