@@ -11,10 +11,11 @@ export default function Header() {
 
   const { scrollY } = useScroll()
 
-  const width = useTransform(scrollY, [0, 150], ['clamp(250px, 40vw, 420px)', 'clamp(96px, 8vw, 112px)'])
-  const height = useTransform(scrollY, [0, 150], ['clamp(270px, 34vw, 280px)', 'clamp(55px, 10vw, 72px)'])
-  const x = useTransform(scrollY, [0, 150], ['10%', '0%'])
-  const y = useTransform(scrollY, [0, 150], ['10%', '0%'])
+  const width = useTransform(scrollY, [0, 150], ['clamp(250px, 40vw, 450px)', 'clamp(92px, 7vw, 112px)'])
+  const height = useTransform(scrollY, [0, 150], ['clamp(270px, 34vw, 300px)', 'clamp(50px, 10vw, 72px)'])
+
+  const x = useTransform(scrollY, [0, 150], ['30%', '0%'])
+  const y = useTransform(scrollY, [0, 150], ['20%', '0%'])
 
   useEffect(() => {
     const sections = navLinks.map(({ id }) => document.getElementById(id)).filter(Boolean)
@@ -40,7 +41,7 @@ export default function Header() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 mx-auto flex max-w-8xl items-center justify-between border-b border-white/10 bg-black/[0.08] px-4 py-3 shadow-lg backdrop-blur-2xl sm:px-6">
-      <Link href="#top" aria-label="Liascope" className="relative sm:h-18 sm:w-28 h-12 w-22 ">
+      <Link href="#top" aria-label="Liascope" className="relative sm:h-16 sm:w-28 h-12 w-22 ">
         {' '}
         <motion.div
           style={{
@@ -51,7 +52,7 @@ export default function Header() {
             y,
           }}
         >
-          <Image src="/logo.png" alt="Liascope" fill priority className="object-contain saturate-50 md:p-1 pr-2 shrink" sizes="96px" />
+          <Image src="/logo.png" alt="Liascope" fill priority className="object-contain saturate-55 md:p-1 pr-3 shrink" sizes="300px" />
         </motion.div>
       </Link>
 
