@@ -42,7 +42,7 @@ export default function Hero() {
         className="mx-auto w-full max-w-7xl px-6"
       >
         <div className="max-w-5xl">
-          <h1 className="text-5xl font-semibold tracking-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.65)] sm:text-7xl lg:text-8xl">
+          <h1 className="text-4xl font-semibold tracking-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.65)] sm:text-6xl lg:text-8xl">
             Exploring ideas.
             <br />
             <span className="text-violet-200 drop-shadow-[0_2px_10px_rgba(0,0,0,0.7)]">Crafting experiences.</span>
